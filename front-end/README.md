@@ -1,8 +1,10 @@
-![thumbnail-Desafio Java (1)](https://github.com/jacqueline-oliveira/3356-java-desafio-front/assets/66698429/6f1cf2db-ca91-493b-b37c-2c08ad2afc50)
+![thumbnail-Formação Java](https://github.com/jacqueline-oliveira/3356-java-web-front/assets/66698429/7bd89d79-1385-4f62-adea-d4a27e79f728)
 
-# Front-end da aplicação: Frases clássicas de filmes e séries ScreenMatch
+# Front-end da aplicação ScreenMatch
 
-Essa é a aplicação Front-end que será utilizada no desafio proposto na última aula do curso.
+Essa é a aplicação Front-end que será utilizada no curso.
+
+Foi desenvolvida pela [Monica Hillman](https://cursos.alura.com.br/user/monicahillman)
 
 Para visualizar a mesma, após o download ou clone do projeto, abra-a com o VS Code
 
@@ -12,15 +14,14 @@ Feito isso, clique com o botão direito no arquivo **index.html** e escolha "Ope
 
 A princípio, caso a sua API ainda não esteja desenvolvida, o conteúdo que você verá será esse abaixo:
 
-
-![image](https://github.com/jacqueline-oliveira/3356-java-desafio-front/assets/66698429/4b612a93-09d8-4376-8c30-8b18fbecd2fc)
-
+![image](https://github.com/jacqueline-oliveira/3356-java-web-front/assets/66698429/b059bf8b-df40-4a51-8a27-9d1058305955)
 
 
-Após a finalização do desafio, seu projeto estará completo e a aplicação irá mostrar os dados, de forma similar à abaixo:
+Após a finalização do curso, seu projeto estará completo, já com as séries cadastradas e a API com as rotas prontas. Sendo assim, a aplicação irá mostrar os dados, de forma similar à abaixo:
 
 
-![image](https://github.com/jacqueline-oliveira/3356-java-desafio-front/assets/66698429/bbd2799d-1360-4f0d-9330-f3a002c1a8c4)
+![image](https://github.com/jacqueline-oliveira/3356-java-web-front/assets/66698429/00670340-c0fd-4035-b01a-af25aeff28a0)
 
 
-# Bom desafio!
+
+# Bons estudos!
